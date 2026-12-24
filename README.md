@@ -14,7 +14,7 @@ A few changes:
 
 This is designed around Nix, there's a `package` and `hjemModule`.
 
-You can try it out with `nix run .`
+You can try it out with `nix run github:paperdev-code/lgb`
 
 ## Legal
 
