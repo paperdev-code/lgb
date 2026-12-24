@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Looking Glass Bridge
+Comment=Facilitates communication between the computer and any connected Looking Glass devices
+Exec=LookingGlassBridge
+Icon=looking-glass-bridge
+Terminal=false
+StartupWMClass=LookingGlassBridge
+Categories=Graphics;Utility;
